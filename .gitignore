@@ -1,0 +1,14 @@
+.venv/
+.idea/
+.vscode/
+*.iml
+*.class
+target/
+*.db
+*.db-*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.log
+.DS_Store
